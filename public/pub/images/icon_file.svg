@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="19" height="25" viewBox="0 0 19 25">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_881" data-name="사각형 881" width="19" height="25" transform="translate(0.366 -0.06)" fill="#ccc"/>
+    </clipPath>
+  </defs>
+  <g id="그룹_1516" data-name="그룹 1516" transform="translate(-0.366 0.06)">
+    <g id="그룹_1515" data-name="그룹 1515" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="패스_578" data-name="패스 578" d="M426.849,6.706h4.638L425,0V4.857a1.849,1.849,0,0,0,1.849,1.849" transform="translate(-411.683 0)" fill="#ccc"/>
+      <path id="패스_579" data-name="패스 579" d="M11.751,4.857V0h-9.9A1.849,1.849,0,0,0,0,1.849V23.031A1.849,1.849,0,0,0,1.849,24.88H17.955A1.849,1.849,0,0,0,19.8,23.031V8.272H15.166a3.419,3.419,0,0,1-3.416-3.415m3.541,14.906H4.512a.783.783,0,0,1,0-1.567H15.291a.783.783,0,1,1,0,1.567m0-4.359H4.512a.783.783,0,0,1,0-1.567H15.291a.783.783,0,0,1,0,1.567m.783-5.143a.783.783,0,0,1-.783.783H4.512a.783.783,0,1,1,0-1.567H15.291a.783.783,0,0,1,.783.783" transform="translate(0 0)" fill="#ccc"/>
+    </g>
+  </g>
+</svg>

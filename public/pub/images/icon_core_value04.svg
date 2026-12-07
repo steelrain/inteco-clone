@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61.523" height="60.981" viewBox="0 0 61.523 60.981">
+  <circle id="타원_759" data-name="타원 759" cx="16" cy="16" r="16" transform="translate(0 5.605)" fill="#175e8e" opacity="0.2"/>
+  <g id="그룹_30520" data-name="그룹 30520" transform="translate(-1464 -2955.395)">
+    <path id="패스_57747" data-name="패스 57747" d="M106.535,87.789A16.108,16.108,0,1,0,79.752,99.848a10.454,10.454,0,0,1,3.526,7.826h0A2.022,2.022,0,0,0,85.3,109.7H95.554a2.022,2.022,0,0,0,2.022-2.022,10.454,10.454,0,0,1,3.526-7.827A16.062,16.062,0,0,0,106.535,87.789Z" transform="translate(1407.825 2894.953)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1333" data-name="선 1333" x2="12.031" y2="0.01" transform="translate(1492.498 3009.695)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="패스_57748" data-name="패스 57748" d="M147.738,304.642V311.4a3.927,3.927,0,0,1-3.927,3.926h-4.584A3.927,3.927,0,0,1,135.3,311.4v-6.762" transform="translate(1356.807 2700.045)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1334" data-name="선 1334" x2="5.134" transform="translate(1519.389 2982.828)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1335" data-name="선 1335" x2="5.134" transform="translate(1471.476 2983.898)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1336" data-name="선 1336" x2="3.108" y2="3.108" transform="translate(1513.673 2998.412)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1337" data-name="선 1337" x2="2.93" y2="3.108" transform="translate(1479.396 2964.137)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1338" data-name="선 1338" y1="3.108" x2="3.108" transform="translate(1513.673 2964.137)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1339" data-name="선 1339" y1="3.108" x2="3.108" transform="translate(1479.396 2998.414)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <line id="선_1340" data-name="선 1340" y1="5.134" transform="translate(1498.089 2956.395)" fill="none" stroke="#003f8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1900" height="900" viewBox="0 0 1900 900">
+  <defs>
+    <linearGradient id="linear-gradient" x2="1.1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d55d74"/>
+      <stop offset="0.1" stop-color="#908147"/>
+      <stop offset="0.3" stop-color="#579e22"/>
+      <stop offset="0.4" stop-color="#4b9540"/>
+      <stop offset="0.75" stop-color="#13418e"/>
+      <stop offset="1" stop-color="#3d458a"/>
+    </linearGradient>
+  </defs>
+  <g id="푸터">
+    <rect id="사각형_67" data-name="사각형 67" width="1900" height="900" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

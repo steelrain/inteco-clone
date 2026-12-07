@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="11.286" height="7.409" viewBox="0 0 11.286 7.409">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_49" data-name="사각형 49" width="7.409" height="11.286" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Vector_Smart_Object" data-name="Vector Smart Object" transform="matrix(0, -1, 1, 0, 0, 7.409)">
+    <g id="그룹_62" data-name="그룹 62">
+      <g id="그룹_61" data-name="그룹 61" clip-path="url(#clip-path)">
+        <path id="패스_69" data-name="패스 69" d="M5.825,11.286A1.584,1.584,0,0,0,6.92,8.556L3.875,5.643,6.92,2.729A1.584,1.584,0,0,0,4.731.439L.489,4.5a1.585,1.585,0,0,0,0,2.29l4.242,4.058a1.578,1.578,0,0,0,1.094.44"/>
+      </g>
+    </g>
+  </g>
+</svg>

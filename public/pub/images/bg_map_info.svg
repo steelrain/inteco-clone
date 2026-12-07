@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="538" height="298" viewBox="0 0 538 298">
+  <defs>
+    <filter id="합치기_13" x="0" y="0" width="538" height="298" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feFlood flood-opacity="0.102"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#합치기_13)">
+    <path id="합치기_13-2" data-name="합치기 13" d="M302.729,234.2l6.547-14.67H10a10,10,0,0,1-10-10V10A10,10,0,0,1,10,0H468a10,10,0,0,1,10,10V209.527a10,10,0,0,1-10,10H335.221a2.818,2.818,0,0,1-.969,1l-27.076,16.98A3.139,3.139,0,0,1,305.5,238,2.791,2.791,0,0,1,302.729,234.2Z" transform="translate(30 27)" fill="#fff"/>
+  </g>
+</svg>

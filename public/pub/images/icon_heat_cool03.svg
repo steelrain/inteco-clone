@@ -1,0 +1,20 @@
+<svg id="그룹_5271" data-name="그룹 5271" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="31.024" height="51.764" viewBox="0 0 31.024 51.764">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_5360" data-name="사각형 5360" width="31.024" height="51.764" fill="none"/>
+    </clipPath>
+  </defs>
+  <line id="선_1034" data-name="선 1034" y2="4.31" transform="translate(21.326 23.705)" fill="none" stroke="#505050" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+  <line id="선_1035" data-name="선 1035" y2="3.233" transform="translate(25.636 25.86)" fill="none" stroke="#505050" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+  <g id="그룹_5249" data-name="그룹 5249" transform="translate(0 0)">
+    <g id="그룹_5248" data-name="그룹 5248" clip-path="url(#clip-path)">
+      <path id="패스_14801" data-name="패스 14801" d="M12.629,49.791V47.636c0-1.007-2.362-4.161-3.781-5.659-1.983-2.094-2.441-5.36-3.614-7.061C3.678,32.659,1.8,30.448,1.1,29.393s2.242-2.834,4.175-1.7a14.37,14.37,0,0,1,3.513,3.243,5.655,5.655,0,0,0,2.758,1.611,12.3,12.3,0,0,0,1.078-4.31c.126-6.138,0-15.085,0-15.085a2.155,2.155,0,0,1,4.31,0V27.163" transform="translate(0.078 0.853)" fill="none" stroke="#505050" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14802" data-name="패스 14802" d="M26.567,49.015V47.938c0-1.451,2.155-8.6,2.155-10.775V26.388a2.154,2.154,0,0,0-2.155-2.155H24.412a2.263,2.263,0,0,0-2.155-2.155H20.1A2.905,2.905,0,0,0,17.947,21H15.792" transform="translate(1.224 1.628)" fill="none" stroke="#505050" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <line id="선_1036" data-name="선 1036" y1="6.465" transform="translate(14.861 1.077)" fill="none" stroke="#e4557e" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+      <line id="선_1037" data-name="선 1037" x1="4.572" y1="4.572" transform="translate(5.717 4.864)" fill="none" stroke="#e4557e" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+      <line id="선_1038" data-name="선 1038" x1="6.465" transform="translate(1.93 14.008)" fill="none" stroke="#e4557e" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+      <line id="선_1039" data-name="선 1039" x2="6.465" transform="translate(21.326 14.008)" fill="none" stroke="#e4557e" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+      <line id="선_1040" data-name="선 1040" y1="4.572" x2="4.572" transform="translate(19.432 4.864)" fill="none" stroke="#e4557e" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg id="그룹_4539" data-name="그룹 4539" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60" height="60" viewBox="0 0 60 60">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_4650" data-name="사각형 4650" width="60" height="60" fill="none" stroke="#fff" stroke-width="2"/>
+    </clipPath>
+  </defs>
+  <line id="선_601" data-name="선 601" y2="3" transform="translate(14.063 31.77)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <g id="그룹_4538" data-name="그룹 4538">
+    <g id="그룹_4537" data-name="그룹 4537" clip-path="url(#clip-path)">
+      <path id="패스_14107" data-name="패스 14107" d="M21.2,57.187a43.024,43.024,0,0,0,8.247.762A82.188,82.188,0,0,0,40.539,57.3" transform="translate(-1.325 -3.574)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14108" data-name="패스 14108" d="M12.613,54.369l1.3,7.154h5.625l1.129-4.512" transform="translate(-0.788 -3.398)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14109" data-name="패스 14109" d="M39.276,54.73l1.1,4.4H46l1.3-7.149c3.387-5.038,5.262-9.067,5.262-14.413,0-11.392-7.5-18.654-23.437-18.654-1.042,0-5.625,0-7.5.938-1.875-2.812-8.3-4.242-11.25-3.75,0,4.592.938,6.467,1.547,9.374-1.547.843-3.422,4.036-4.359,8.819L2.61,35A1.874,1.874,0,0,0,1,36.852v6.859a1.87,1.87,0,0,0,.552,1.34,43.23,43.23,0,0,0,10.334,6.921" transform="translate(-0.063 -1)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <circle id="타원_222" data-name="타원 222" cx="4.688" cy="4.688" r="4.688" transform="translate(26.25 4.688)" fill="none" stroke="#78bc28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14110" data-name="패스 14110" d="M58.813,32.991a2.83,2.83,0,0,1,3.75,2.813c0,2.813-3.75,4.688-6.562,2.813" transform="translate(-3.5 -2.053)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14111" data-name="패스 14111" d="M38.25,24.944a39.715,39.715,0,0,0-8.437-.837c-.448,0-1.552,0-2.812.077" transform="translate(-1.688 -1.507)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="51" viewBox="0 0 50 51">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_5365" data-name="사각형 5365" width="50" height="51" transform="translate(-0.031 0.341)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="그룹_5272" data-name="그룹 5272" transform="translate(0.031 -0.341)">
+    <g id="그룹_5256" data-name="그룹 5256" clip-path="url(#clip-path)">
+      <path id="패스_14814" data-name="패스 14814" d="M16,41.328a2.56,2.56,0,0,1,2.155-1.078H33.24c1.2,0,7.783-6.6,8.62-7.543a57.6,57.6,0,0,0,5.388-8.62,4.312,4.312,0,0,0-4.31-1.078c-1.905.443-3.026,1.81-4.31,4.31l-4.939,2.564" transform="translate(1.24 1.772)" fill="none" stroke="#505050" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14815" data-name="패스 14815" d="M23.085,33.543h8.62c4.31,0,4.31-5.388,0-5.388H26.012c-.9,0-2.581-2.155-4-2.155H16.62c-1.456,0-3.265,1.181-4.31,2.155L8,32.465" transform="translate(0.62 2.015)" fill="none" stroke="#505050" stroke-linejoin="round" stroke-width="2"/>
+      <rect id="사각형_5364" data-name="사각형 5364" width="7.619" height="18.286" transform="translate(1.078 37.713) rotate(-45)" fill="none" stroke="#505050" stroke-linejoin="round" stroke-width="2"/>
+      <line id="선_1042" data-name="선 1042" x2="3" y2="3" transform="translate(5.969 37.341)" fill="none" stroke="#505050" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14816" data-name="패스 14816" d="M44.318,17.853H37.853l-4.31-4.31H26V11.388a3.232,3.232,0,0,1,3.233-3.233h3.233L34.62,6h4.31" transform="translate(2.016 0.465)" fill="none" stroke="#e4557e" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14817" data-name="패스 14817" d="M31.388,26.7V25.62l-2.155-2.155H27.078A1.078,1.078,0,0,1,26,22.388V20.233A3.232,3.232,0,0,1,29.233,17h4.315l4.3,4.31v2.155" transform="translate(2.016 1.318)" fill="none" stroke="#e4557e" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14818" data-name="패스 14818" d="M11,18.775h2.155L15.31,16.62V15.543l2.155-2.155H19.62V10.155A2.154,2.154,0,0,0,17.465,8H14.233" transform="translate(0.853 0.62)" fill="none" stroke="#e4557e" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14819" data-name="패스 14819" d="M17.233,24.388l2.155-2.155V21.155L17.233,19H16.155L14,21.155" transform="translate(1.085 1.473)" fill="none" stroke="#e4557e" stroke-linejoin="round" stroke-width="2"/>
+      <path id="패스_14813" data-name="패스 14813" d="M14.234,28.295a17.237,17.237,0,1,1,29.994-3.589" transform="translate(0.853 0.078)" fill="none" stroke="#505050" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
