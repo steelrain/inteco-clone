@@ -40,7 +40,7 @@ export default function HeatingCooling() {
               ['철저한 안전관리', '보일러와 같은 자체 열생산시설과 연료의 저장 및 수송시설이 필요 없어 화재, 폭발, 질식사고의 위험이 없습니다.', '05'],
             ].map(([t, b, n]) => (
               <div className="icon-card" key={t}>
-                <img src={`/pub/images/icon_heating_cooling0${n}.svg`} alt="" />
+                <img src={`/pub/images/icon_heating_cooling${n}.svg`} alt="" />
                 <strong>{t}</strong>
                 <p>{b}</p>
               </div>
@@ -68,7 +68,7 @@ export default function HeatingCooling() {
               ['에너지 이용 효율 극대화', '연료를 사용해 전력과 열을 동시 생산하여 에너지 이용 효율을 극대화하며 소각장, 제철소 등의 여열도 이용합니다.', '03'],
             ].map(([t, b, n]) => (
               <div className="icon-card" key={t}>
-                <img src={`/pub/images/icon_heat_cool0${n}.svg`} alt="" />
+                <img src={`/pub/images/icon_heat_cool${n}.svg`} alt="" />
                 <strong>{t}</strong>
                 <p>{b}</p>
               </div>

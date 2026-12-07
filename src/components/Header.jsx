@@ -46,9 +46,9 @@ export default function Header({ onHero = false }) {
       <header
         className={[
           'site-header',
-          onHero ? 'on-hero' : '',
-          scrolled || !onHero ? 'scrolled' : '',
-          scrolled ? 'compact' : '',
+          onHero || !scrolled ? 'on-hero' : '',
+          scrolled ? 'scrolled compact' : '',
+          !onHero && !scrolled ? 'over-banner' : '',
           hidden && !megaOpen && !sitemapOpen ? 'hide' : '',
           megaOpen ? 'mega-open' : '',
         ].join(' ')}
