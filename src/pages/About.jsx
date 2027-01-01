@@ -212,10 +212,11 @@ export function History() {
     <Shell title="연혁" current="연혁">
       <div className="history-intro">
         <img src="/pub/images/img_history01.jpg" alt="" />
-        <p style={{ fontSize: 20, lineHeight: 1.7, color: '#333' }}>
-          인천종합에너지는 인천지역의 지역 냉·난방 공급을 통한 쾌적한 생활환경 조성 및 국가 에너지
-          절약에 기여하기 위해 지속적인 노력을 하고 있습니다.
-        </p>
+        <div>
+          <p className="history-kicker">SINCE 2004</p>
+          <p className="history-lead">깨끗한 에너지 따뜻한 세상, 청라에너지가 만들어갑니다.</p>
+          <p className="history-copy">청라에너지가 지나온 발자취를 확인하실 수 있습니다.</p>
+        </div>
       </div>
       <div className="history-layout">
         <div className="sticky-img">
@@ -227,7 +228,10 @@ export function History() {
               <div className="year">{block.year}</div>
               <div>
                 {block.items.map((item) => (
-                  <div className="item" key={`${block.year}-${item.month}-${item.text}`}>
+                  <div
+                    className={item.cont ? 'item cont' : 'item'}
+                    key={`${block.year}-${item.month}-${item.text}`}
+                  >
                     <b>{item.month}</b>
                     <span>{item.text}</span>
                   </div>
