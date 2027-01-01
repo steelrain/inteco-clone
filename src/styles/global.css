@@ -1814,6 +1814,29 @@ p {
   object-fit: cover;
 }
 
+.history-kicker {
+  margin: 0 0 12px;
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.history-lead {
+  margin: 0 0 12px;
+  font-size: 22px;
+  line-height: 1.6;
+  color: #111;
+  font-weight: 700;
+}
+
+.history-copy {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+}
+
 .history-layout {
   display: grid;
   grid-template-columns: 360px 1fr;
@@ -1847,6 +1870,10 @@ p {
   color: #111;
 }
 
+.timeline .year-block > div {
+  min-width: 0;
+}
+
 .timeline .item {
   display: grid;
   grid-template-columns: 40px 1fr;
@@ -1856,8 +1883,21 @@ p {
   font-size: 16px;
 }
 
+.timeline .item span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .timeline .item b {
   color: var(--blue);
+}
+
+.timeline .item.cont {
+  margin-top: -4px;
+}
+
+.timeline .item.cont b {
+  visibility: hidden;
 }
 
 .directions-grid {
@@ -2297,6 +2337,11 @@ p {
   .stats {
     grid-template-columns: 1fr;
   }
+
+  .history-layout .sticky-img {
+    position: static;
+    margin-bottom: 8px;
+  }
   .media-item {
     border-right: 0;
     border-bottom: 1px solid #ddd;
@@ -2376,6 +2421,39 @@ p {
   .action-guides,
   .ceo-policy {
     grid-template-columns: 1fr;
+  }
+
+  .history-intro img,
+  .history-layout .sticky-img img {
+    height: 220px;
+  }
+
+  .history-lead {
+    font-size: 18px;
+  }
+
+  .history-copy {
+    font-size: 16px;
+  }
+
+  .timeline .year-block {
+    grid-template-columns: 72px 1fr;
+    gap: 12px;
+    padding: 18px 0;
+  }
+
+  .timeline .year {
+    font-size: 26px;
+  }
+
+  .timeline .item {
+    grid-template-columns: 32px 1fr;
+    gap: 8px;
+    font-size: 15px;
+  }
+
+  .timeline .item span {
+    padding-right: 76px;
   }
 
   .cndh-vision-lead {
