@@ -663,7 +663,7 @@ p {
   width: 115px;
   height: 115px;
   border-radius: 50%;
-  background: var(--pink);
+  background: var(--blue);
   display: grid;
   place-items: center;
   z-index: 2;
