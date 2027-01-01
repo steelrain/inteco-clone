@@ -2,7 +2,7 @@ import Layout from '../components/Layout'
 import PageBanner from '../components/PageBanner'
 import { NAV } from '../data/nav'
 
-const ESG = NAV.find((n) => n.id === 'esg')
+const ESG = NAV.find((n) => n.id === 'recruit') || NAV[0]
 const ITEMS = ESG.children.map(({ label, to }) => ({ label, to }))
 
 function Shell({ title, current, image = '/pub/images/svisual0301.jpg', children }) {

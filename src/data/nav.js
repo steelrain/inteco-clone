@@ -5,17 +5,9 @@ export const NAV = [
     to: '/about_us/ceo_greeting',
     children: [
       { label: 'CEO 인사말', to: '/about_us/ceo_greeting' },
-      { label: '비전', to: '/about_us/vision' },
+      { label: 'VISION', to: '/about_us/vision' },
       { label: '연혁', to: '/about_us/history' },
-      {
-        label: '경영공시',
-        to: '/about_us/financial_status2',
-        children: [
-          { label: '재무·부채관리', to: '/about_us/financial_status2' },
-          { label: '공고', to: '/about_us/financial_status3' },
-        ],
-      },
-      { label: '찾아오시는 길', to: '/about_us/directions' },
+      { label: '오시는길', to: '/about_us/directions' },
     ],
   },
   {
@@ -23,89 +15,66 @@ export const NAV = [
     label: '사업소개',
     to: '/business_introduction/heating_cooling',
     children: [
-      { label: '지역냉난방 사업', to: '/business_introduction/heating_cooling' },
-    ],
-  },
-  {
-    id: 'esg',
-    label: 'ESG 경영',
-    to: '/esg_management/promotion_system',
-    children: [
-      { label: 'ESG협의체 조직도', to: '/esg_management/promotion_system' },
-      { label: 'ESG 정책', to: '/esg_management/policy' },
-      {
-        label: 'Environmental',
-        to: '/esg_management/environmental',
-        children: [
-          { label: '환경경영', to: '/esg_management/environmental' },
-          { label: '환경관리', to: '/esg_management/environmental2' },
-          { label: '기후변화대응', to: '/esg_management/environmental3' },
-        ],
-      },
-      {
-        label: 'Social',
-        to: '/esg_management/social',
-        children: [
-          { label: '인사/복지', to: '/esg_management/social' },
-          { label: '안전보건관리', to: '/esg_management/social2' },
-          { label: '고객', to: '/esg_management/social3' },
-          { label: '사회공헌', to: '/esg_management/social4' },
-        ],
-      },
-      {
-        label: 'Governance',
-        to: '/esg_management/governance',
-        children: [
-          { label: '지배구조', to: '/esg_management/governance' },
-          { label: '윤리경영', to: '/esg_management/governance2' },
-        ],
-      },
-      { label: '지속가능경영보고서', to: '/esg_management/sustainability_report' },
+      { label: '주요사업', to: '/business_introduction/heating_cooling' },
+      { label: '지역냉난방효과', to: '/business_introduction/heating_cooling' },
+      { label: '시설 및 공급현황', to: '/business_introduction/heating_cooling' },
     ],
   },
   {
     id: 'open',
-    label: '열린경영',
-    to: '/open_management/notice',
+    label: '홍보/소식',
+    to: '/open_management/news',
     children: [
+      { label: 'News', to: '/open_management/news' },
       { label: '공지사항', to: '/open_management/notice' },
-      { label: '보도자료', to: '/open_management/news' },
     ],
   },
   {
     id: 'service',
-    label: '고객지원',
+    label: '고객서비스',
     to: '/service_center/partner',
     children: [
-      { label: '고객지원', to: '/service_center/partner' },
-      {
-        label: '질문과 답변',
-        to: '/service_center/qna',
-        children: [
-          { label: '자주 묻는 질문', to: '/service_center/qna' },
-          { label: '문의하기', to: '/service_center/qna2' },
-          { label: '사용 및 관리요령', to: '/service_center/qna3' },
-          { label: '열요금 시뮬레이션', to: '/service_center/qna4' },
-          { label: '공사비부담금 시뮬레이션', to: '/service_center/qna5' },
-        ],
-      },
+      { label: '공지사항', to: '/open_management/notice' },
+      { label: '고객시설물관리', to: '/service_center/qna3' },
+      { label: '묻고답하기', to: '/service_center/qna' },
+      { label: '열요금표', to: '/service_center/qna4' },
+      { label: '공사비부담금 부과기준', to: '/service_center/qna5' },
+      { label: '고객서비스', to: '/service_center/partner' },
     ],
   },
   {
-    id: 'cyber',
-    label: '사이버투어',
-    to: '/cyber_power_plant/tour',
-    children: [{ label: '사이버투어', to: '/cyber_power_plant/tour' }],
+    id: 'info',
+    label: '정보·입찰',
+    to: '/about_us/financial_status3',
+    children: [
+      { label: '공고', to: '/about_us/financial_status3' },
+      { label: '공지사항', to: '/open_management/notice' },
+    ],
+  },
+  {
+    id: 'recruit',
+    label: '인재채용',
+    to: '/esg_management/social',
+    children: [
+      { label: '인재상', to: '/esg_management/social' },
+      { label: '인사·복지', to: '/esg_management/social' },
+      { label: '입사가이드', to: '/esg_management/social2' },
+    ],
   },
 ]
 
 export const FAMILY_SITES = [
-  { label: 'GS칼텍스', href: 'https://www.gscaltex.com' },
+  { label: '한국서부발전㈜', href: 'https://www.iwest.co.kr/new/docu/main.asp' },
   { label: 'GS에너지', href: 'http://www.gsenergy.co.kr' },
-  { label: 'GS EPS', href: 'https://www.gseps.com' },
-  { label: 'GS 파워', href: 'https://www.gspower.co.kr' },
-  { label: 'GS E&R', href: 'https://www.gsenr.com' },
 ]
+
+export function navItemActive(item, pathname) {
+  const match = (to) => pathname === to
+  if (match(item.to)) return true
+  const walk = (nodes) =>
+    (nodes || []).some((child) => match(child.to) || walk(child.children))
+  return walk(item.children)
+}
 
 export const MEDIA_ITEMS = [
   { id: 1, category: '공지사항', cat: 'notice', year: '2026.', date: '09.10', title: '지역난방 사용자설비 온라인 교육 안내', to: '/open_management/notice' },

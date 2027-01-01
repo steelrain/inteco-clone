@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { NAV } from '../data/nav'
+import { NAV, navItemActive } from '../data/nav'
 
 export default function Header({ onHero = false }) {
   const location = useLocation()
@@ -35,14 +35,6 @@ export default function Header({ onHero = false }) {
 
   return (
     <>
-      <div className="top-guide">
-        <div className="inner">
-          <a href="https://www.incheon.go.kr/index" target="_blank" rel="noreferrer">
-            <img src="/pub/images/header-theme-logo-incheon-s.png" alt="인천광역시" />
-          </a>
-        </div>
-      </div>
-
       <header
         className={[
           'site-header',
@@ -55,13 +47,13 @@ export default function Header({ onHero = false }) {
         onMouseLeave={() => setMegaOpen(false)}
       >
         <div className="inbox">
-          <h1 className="sound-only">인천종합에너지</h1>
-          <Link to="/" className="logo" aria-label="인천종합에너지 메인으로 이동" />
+          <h1 className="sound-only">청라에너지</h1>
+          <Link to="/" className="logo" aria-label="청라에너지 메인으로 이동" />
 
           <nav className="gnb" aria-label="주요 메뉴" onMouseEnter={() => setMegaOpen(true)}>
             <ul>
               {NAV.map((item) => (
-                <li key={item.id} className={location.pathname.startsWith(item.to.split('/').slice(0, 2).join('/') || item.to) || location.pathname.startsWith(`/${item.to.split('/')[1]}`) ? 'on' : ''}>
+                <li key={item.id} className={navItemActive(item, location.pathname) ? 'on' : ''}>
                   <Link to={item.to}>
                     <span>{item.label}</span>
                   </Link>
@@ -107,7 +99,7 @@ export default function Header({ onHero = false }) {
                   <div className="col" key={col.id}>
                     {col.children.map((child) => (
                       <Link
-                        key={child.to}
+                        key={`${col.id}-${child.label}`}
                         to={child.to}
                         className={location.pathname === child.to ? 'active' : ''}
                         onClick={() => setMegaOpen(false)}
@@ -118,9 +110,9 @@ export default function Header({ onHero = false }) {
                   </div>
                 ))}
               </div>
-              <a className="mega-cs" href="http://cscenter.e-inteco.co.kr/inteco/" target="_blank" rel="noreferrer">
+              <a className="mega-cs" href="http://59.18.101.122:8080/" target="_blank" rel="noreferrer">
                 <img src="/pub/images/icon_gnb_ai3.svg" alt="" />
-                <strong>고객마당</strong>
+                <strong>열요금조회ㆍ바우처관리</strong>
               </a>
             </div>
           </div>
@@ -148,14 +140,14 @@ export default function Header({ onHero = false }) {
           </div>
           <div className="sub-panel">
             {activeGroup.children.map((child) => (
-              <div key={child.to}>
+              <div key={`${activeGroup.id}-${child.label}`}>
                 <Link to={child.to} onClick={() => setSitemapOpen(false)}>
                   {child.label}
                 </Link>
                 {child.children?.length ? (
                   <div className="dep">
                     {child.children.map((dep) => (
-                      <Link key={dep.to} to={dep.to} onClick={() => setSitemapOpen(false)}>
+                      <Link key={`${child.label}-${dep.label}`} to={dep.to} onClick={() => setSitemapOpen(false)}>
                         {dep.label}
                       </Link>
                     ))}

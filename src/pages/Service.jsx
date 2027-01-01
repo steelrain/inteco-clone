@@ -10,7 +10,7 @@ export function Partner() {
     <Layout>
       <PageBanner
         title="고객지원"
-        section="고객지원"
+        section="고객서비스"
         current="고객지원"
         items={ITEMS}
         image="/pub/images/svisual0501.png"
@@ -50,7 +50,7 @@ export function Qna() {
     <Layout>
       <PageBanner
         title="질문과 답변"
-        section="고객지원"
+        section="고객서비스"
         current="질문과 답변"
         items={ITEMS}
         image="/pub/images/svisual0501.png"
