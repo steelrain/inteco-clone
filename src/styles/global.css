@@ -1535,6 +1535,16 @@ p {
   color: #222;
 }
 
+.signature img {
+  width: 259px;
+  max-width: 100%;
+  height: auto;
+}
+
+.greeting .body-copy p + p {
+  margin-top: 14px;
+}
+
 .vision-pill {
   display: inline-flex;
   align-items: center;
