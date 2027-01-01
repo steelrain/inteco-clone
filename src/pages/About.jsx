@@ -62,62 +62,146 @@ export function CeoGreeting() {
   )
 }
 
-export function Vision() {
-  const values = [
-    {
-      icon: '/pub/images/icon_core_value01.svg',
-      title: 'Confidence',
-      tags: '#믿음 #상호존중 #상생',
-      body: '서로 믿고 상호존중하며 상생 방안을 찾아 실천한다',
-    },
-    {
-      icon: '/pub/images/icon_core_value02.svg',
-      title: 'Communication',
-      tags: '#오픈마인드 #소통 #시너지',
-      body: '열린 마음으로 고객과 소통하여 시너지를 창출한다',
-    },
-    {
-      icon: '/pub/images/icon_core_value03.svg',
-      title: 'Change',
-      tags: '#역량강화 #선제적 대응 #함께 성장',
-      body: '역량 강화를 통해 변화에 선제적으로 대응하여 함께 성장한다',
-    },
-    {
-      icon: '/pub/images/icon_core_value04.svg',
-      title: 'Challenge',
-      tags: '#창의적 사고 #가능성에 도전 #성과창출',
-      body: '창의적인 사고로 실패를 두려워하지않고 가능성에 도전하여 성과를 창출한다',
-    },
-  ]
+const VISION_GOALS = [
+  '매출 1,500억원 달성',
+  '누적열공급 25만가구 돌파',
+  '산업재해율 업계최저',
+  '대한민국 일자리 으뜸 기업 선정',
+]
 
+const VISION_VALUES = [
+  '책임감 있는 프로의식',
+  '성장을 향한 도전정신',
+  '안전을 위한 정도추구',
+  '신뢰받는 협력관계',
+]
+
+const VISION_STRATEGY = [
+  '핵심사업 경쟁력 제고',
+  '미래 성장기반 확대',
+  '사고요소 완벽제거',
+  '상생의 노사관계 실현',
+]
+
+const ACTION_GUIDES = [
+  {
+    title: '책임의식',
+    tags: '자기주도, 투명, 합리',
+    body: '우리는 각자 주인 된 자세로 모든 일을 투명하고 합리적으로 주도하며 그 결과에 대해 책임진다.',
+  },
+  {
+    title: '전문역량',
+    tags: '자기계발, 노하우, 성장',
+    body: '우리는 창의적인 사고와 끊임없는 자기계발로 회사와 더불어 성장해 나간다.',
+  },
+  {
+    title: '소통협력',
+    tags: '팀워크, 배려, 존중',
+    body: '우리는 상호존중을 기초로 공동의 목표를 달성하기 위해 서로 소통하고 협력한다.',
+  },
+  {
+    title: '고객지향',
+    tags: '상생, 고객중시, 인정',
+    body: '우리는 고품질 에너지를 안정적으로 공급함으로써 고객과 상생 · 공존한다.',
+  },
+]
+
+const CEO_POLICY = [
+  {
+    title: '안전 최우선',
+    lead: '안정적 열공급을 위한 제반임무 완수',
+    items: [
+      '안전마인드 확산과 무사고 실현을 위한 선제적 조치',
+      '적극적인 유지보수 활동 전개로 설비신뢰도 향상',
+      '열배관 건설공사 적기 시행으로 안정적 열공급 기반 조성',
+    ],
+  },
+  {
+    title: '혁신과 도전',
+    lead: '지속적 체질개선으로 강한기업 지향',
+    items: [
+      '투자재원의 적기 확보와 재무리스크의 효과적 관리',
+      '저가열원 개발 등 원가와 수익에 근거한 新성장동력 확대 발굴',
+      '경영효율성 제고를 위한 성과지향 사고 확립, 적극적 업무추진',
+    ],
+  },
+  {
+    title: '신뢰와 화합',
+    lead: '소통과 조화의 리더십에 기초한 열린경영 실현',
+    items: [
+      '내부구성원, 주주사, 고객, 유관기관 등과 소통폭 확대',
+      '인화단결을 바탕으로 즐겁게 일하는 업무풍토 정착',
+      '사회적 책임과 윤리경영에 앞장서는 고품격 기업문화 조성',
+    ],
+  },
+]
+
+function VisionList({ items }) {
+  return (
+    <ul className="vision-quad">
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  )
+}
+
+export function Vision() {
   return (
     <Shell title="비전" current="비전">
-      <div style={{ textAlign: 'center' }}>
-        <div className="eyebrow poppins" style={{ fontWeight: 600, color: '#222' }}>
-          Vision
-        </div>
-        <div className="vision-pill">Value No.1 Sustainable Clean energy Partner</div>
-        <p style={{ fontSize: 20, color: '#333', lineHeight: 1.7 }}>
-          깨끗한 에너지 서비스를 통해 고객과 함께 성장하는{' '}
-          <span className="green" style={{ color: 'var(--green)', fontWeight: 700 }}>
-            친환경 기업
-          </span>
-          을 만들겠습니다.
-        </p>
-      </div>
-      <div className="vision-band" />
-      <h4 style={{ textAlign: 'center', fontSize: 28, color: '#111', marginBottom: 10 }}>CORE VALUE</h4>
-      <div className="core-values">
-        {values.map((v) => (
-          <div className="core-card" key={v.title}>
-            <div className="icon">
-              <img src={v.icon} alt="" />
-            </div>
-            <h4>{v.title}</h4>
-            <div className="tags">{v.tags}</div>
-            <p>{v.body}</p>
+      <div className="cndh-vision">
+        <p className="cndh-vision-lead">깨끗한 에너지 따뜻한 세상, 청라에너지가 만들어갑니다.</p>
+
+        <section className="vision-block">
+          <h4>Vision 2030</h4>
+          <div className="vision-statement">
+            <p>
+              <span>기업이념</span>
+              안전하고 깨끗한 지역냉난방으로 고객의 행복한 삶에 기여한다
+            </p>
+            <p>
+              <span>비전</span>
+              공존의 가치를 높이는 초우량 에너지기업
+            </p>
           </div>
-        ))}
+          <h5>비전목표</h5>
+          <VisionList items={VISION_GOALS} />
+          <h5>핵심가치</h5>
+          <VisionList items={VISION_VALUES} />
+          <h5>전략방향</h5>
+          <VisionList items={VISION_STRATEGY} />
+        </section>
+
+        <section className="vision-block">
+          <h4>사원행동지침</h4>
+          <ul className="action-guides">
+            {ACTION_GUIDES.map((item) => (
+              <li key={item.title}>
+                <h5>{item.title}</h5>
+                <p className="action-tags">{item.tags}</p>
+                <p>{item.body}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="vision-block">
+          <h4>CEO 경영방침</h4>
+          <p className="ceo-policy-slogan">“지속가능 성장”</p>
+          <ul className="ceo-policy">
+            {CEO_POLICY.map((item) => (
+              <li key={item.title}>
+                <h5>{item.title}</h5>
+                <p className="ceo-policy-lead">{item.lead}</p>
+                <ul>
+                  {item.items.map((line) => (
+                    <li key={line}>{line}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </Shell>
   )
