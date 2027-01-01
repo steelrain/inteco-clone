@@ -17,7 +17,7 @@ export function Notice() {
     <Layout>
       <PageBanner
         title="공지사항"
-        section="열린경영"
+        section="홍보/소식"
         current="공지사항"
         items={ITEMS}
         image="/pub/images/svisual0401.png"
@@ -77,7 +77,7 @@ export function News() {
     <Layout>
       <PageBanner
         title="보도자료"
-        section="열린경영"
+        section="홍보/소식"
         current="보도자료"
         items={ITEMS}
         image="/pub/images/svisual0401.png"

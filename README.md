@@ -1,4 +1,4 @@
-# 인천종합에너지 (e-inteco) clone
+# 청라에너지 clone
 
 High-fidelity frontend replica of https://www.e-inteco.co.kr for the inteco-clone Project.
 

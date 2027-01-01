@@ -1,10 +1,10 @@
 :root {
-  --blue: #003f8f;
-  --green: #54a022;
-  --green-dark: #588d19;
-  --teal: #009095;
-  --pink: #f43d6d;
-  --pink-soft: #e4557e;
+  --blue: #0579a0;
+  --green: #499980;
+  --green-dark: #3d8270;
+  --teal: #1c9abd;
+  --pink: #1c9abd;
+  --pink-soft: #0d9dbc;
   --orange: #bf5900;
   --orange-dot: #ed6d04;
   --text: #333;
@@ -14,7 +14,7 @@
   --topbar: #edf1f5;
   --inner: 1520px;
   --header-h: 180px;
-  --gradient: linear-gradient(135deg, #588d19 0%, #009095 53%, #003f8f 100%);
+  --gradient: linear-gradient(135deg, #499980 0%, #1c9abd 53%, #0579a0 100%);
 }
 
 *,
@@ -111,29 +111,10 @@ p {
   left: 0;
 }
 
-/* Top Incheon band */
-.top-guide {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  height: 40px;
-  background: var(--topbar);
-}
-
-.top-guide .inner {
-  display: flex;
-  align-items: center;
-}
-
-.top-guide img {
-  max-height: 24px;
-  width: auto;
-}
-
 /* Header */
 .site-header {
   position: fixed;
-  top: 40px;
+  top: 0;
   left: 0;
   right: 0;
   z-index: 1000;
@@ -141,7 +122,7 @@ p {
 }
 
 .site-header.hide {
-  transform: translateY(calc(-100% - 40px));
+  transform: translateY(-100%);
 }
 
 .site-header .inbox {
@@ -167,16 +148,21 @@ p {
   left: 100px;
   width: 300px;
   height: 100%;
-  background: url('/pub/images/logo_w.svg') no-repeat 50% 50% / contain;
+  background: url('/pub/images/cndh_logo_w.png') no-repeat 50% 50% / contain;
 }
 
 .site-header.scrolled .logo,
 .site-header:not(.on-hero):not(.over-banner) .logo {
-  background-image: url('/pub/images/logo.svg');
+  background-image: url('/pub/images/cndh_logo.png');
 }
 
 .site-header.over-banner .logo {
-  background-image: url('/pub/images/logo_w.svg');
+  background-image: url('/pub/images/cndh_logo_w.png');
+}
+
+.site-header.light-hero .logo,
+.site-header.light-hero.over-banner .logo {
+  background-image: url('/pub/images/cndh_logo.png');
 }
 
 .site-header .gnb {
@@ -214,6 +200,11 @@ p {
 
 .site-header.over-banner .gnb > ul > li > a {
   color: #fff;
+}
+
+.site-header.light-hero .gnb > ul > li > a,
+.site-header.light-hero.over-banner .gnb > ul > li > a {
+  color: #222;
 }
 
 .site-header .gnb > ul > li > a span {
@@ -327,7 +318,8 @@ p {
 
 .mega-cs strong {
   display: block;
-  font-size: 16px;
+  font-size: 15px;
+  line-height: 1.4;
   color: #222;
 }
 
@@ -356,6 +348,11 @@ p {
 
 .site-header.over-banner .lang-btn {
   color: #fff;
+}
+
+.site-header.light-hero .lang-btn,
+.site-header.light-hero.over-banner .lang-btn {
+  color: #222;
 }
 
 .lang-btn::after {
@@ -610,6 +607,28 @@ p {
   line-height: 1.2;
   color: #fff;
   animation: fadeUp 0.8s ease both;
+}
+
+.hero-still {
+  background: #f4f8fb;
+}
+
+.hero-still .hero-media img {
+  object-fit: cover;
+  object-position: 88% center;
+}
+
+.hero-still .hero-media::after {
+  background: linear-gradient(90deg, #f7fbfd 0%, #f7fbfd 34%, rgba(247, 251, 253, 0.88) 48%, rgba(247, 251, 253, 0.18) 68%, rgba(247, 251, 253, 0) 82%);
+}
+
+.hero-still .hero-copy h2 {
+  font-family: Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  color: #0579a0;
+}
+
+.hero-still .hero-copy p {
+  color: #333;
 }
 
 .hero-copy p {
@@ -1111,7 +1130,7 @@ p {
 
 /* Footer */
 .site-footer {
-  background: #0f2a1f url('/pub/images/bg_footer.svg') center / cover no-repeat;
+  background: linear-gradient(135deg, #0579a0 0%, #1c9abd 52%, #499980 100%);
   color: #fff;
   padding: 120px 0 80px;
 }
@@ -1125,7 +1144,7 @@ p {
 }
 
 .site-footer .flogo {
-  width: 280px;
+  width: 220px;
   margin-bottom: 28px;
 }
 
@@ -1169,7 +1188,7 @@ p {
 
 .footer-map {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -1213,7 +1232,7 @@ p {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #00a58e;
+  background: #1c9abd;
   display: grid;
   place-items: center;
   font-style: normal;
@@ -1261,6 +1280,34 @@ p {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+}
+
+.alert-popup-guide {
+  left: auto;
+  right: max(20px, 6vw);
+  top: max(96px, 16vh);
+  width: min(700px, calc(100vw - 40px));
+  z-index: 3001;
+}
+
+.alert-popup .body img {
+  width: 100%;
+  height: auto;
+}
+
+.alert-popup .popup-video {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  background: #111;
+}
+
+.alert-popup .popup-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .alert-popup .body {
@@ -1486,6 +1533,16 @@ p {
   font-family: 'KOTRA_SONGEULSSI', Pretendard, cursive;
   font-size: 28px;
   color: #222;
+}
+
+.signature img {
+  width: 259px;
+  max-width: 100%;
+  height: auto;
+}
+
+.greeting .body-copy p + p {
+  margin-top: 14px;
 }
 
 .vision-pill {
@@ -2075,14 +2132,8 @@ p {
 }
 
 @media (max-width: 767px) {
-  .top-guide {
-    height: 20px;
-  }
-  .top-guide img {
-    max-height: 14px;
-  }
   .site-header {
-    top: 20px;
+    top: 0;
   }
   .site-header .inbox,
   .site-header.compact .inbox,
@@ -2131,11 +2182,18 @@ p {
   .footer-map {
     display: none;
   }
-  .alert-popup {
+  .alert-popup,
+  .alert-popup-guide {
     top: 56px;
     left: 12px;
+    right: auto;
     width: calc(100vw - 24px);
     max-height: calc(100vh - 24px);
+  }
+
+  .alert-popup-guide {
+    top: auto;
+    bottom: 12px;
   }
 
   .alert-popup .body {
