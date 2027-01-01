@@ -160,6 +160,11 @@ p {
   background-image: url('/pub/images/cndh_logo_w.png');
 }
 
+.site-header.light-hero .logo,
+.site-header.light-hero.over-banner .logo {
+  background-image: url('/pub/images/cndh_logo.png');
+}
+
 .site-header .gnb {
   display: flex;
   justify-content: center;
@@ -195,6 +200,11 @@ p {
 
 .site-header.over-banner .gnb > ul > li > a {
   color: #fff;
+}
+
+.site-header.light-hero .gnb > ul > li > a,
+.site-header.light-hero.over-banner .gnb > ul > li > a {
+  color: #222;
 }
 
 .site-header .gnb > ul > li > a span {
@@ -338,6 +348,11 @@ p {
 
 .site-header.over-banner .lang-btn {
   color: #fff;
+}
+
+.site-header.light-hero .lang-btn,
+.site-header.light-hero.over-banner .lang-btn {
+  color: #222;
 }
 
 .lang-btn::after {
@@ -592,6 +607,28 @@ p {
   line-height: 1.2;
   color: #fff;
   animation: fadeUp 0.8s ease both;
+}
+
+.hero-still {
+  background: #f4f8fb;
+}
+
+.hero-still .hero-media img {
+  object-fit: cover;
+  object-position: 88% center;
+}
+
+.hero-still .hero-media::after {
+  background: linear-gradient(90deg, #f7fbfd 0%, #f7fbfd 34%, rgba(247, 251, 253, 0.88) 48%, rgba(247, 251, 253, 0.18) 68%, rgba(247, 251, 253, 0) 82%);
+}
+
+.hero-still .hero-copy h2 {
+  font-family: Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  color: #0579a0;
+}
+
+.hero-still .hero-copy p {
+  color: #333;
 }
 
 .hero-copy p {

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { NAV, navItemActive } from '../data/nav'
 
-export default function Header({ onHero = false }) {
+export default function Header({ onHero = false, lightHero = false }) {
   const location = useLocation()
   const [scrolled, setScrolled] = useState(false)
   const [hidden, setHidden] = useState(false)
@@ -39,6 +39,7 @@ export default function Header({ onHero = false }) {
         className={[
           'site-header',
           onHero || !scrolled ? 'on-hero' : '',
+          onHero && lightHero && !scrolled ? 'light-hero' : '',
           scrolled ? 'scrolled compact' : '',
           !onHero && !scrolled ? 'over-banner' : '',
           hidden && !megaOpen && !sitemapOpen ? 'hide' : '',

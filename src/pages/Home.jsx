@@ -44,39 +44,20 @@ export default function Home() {
   const maxPage = Math.max(0, Math.ceil(filtered.length / 4) - 1)
 
   return (
-    <Layout onHero showFloat={false}>
+    <Layout onHero lightHero showFloat={false}>
       <AlertPopup />
 
-      <section className="hero">
+      <section className="hero hero-still">
         <div className="hero-media">
-          <video
-            id="main_video"
-            muted
-            autoPlay
-            loop
-            playsInline
-            poster="/pub/images/mvisual.jpg"
-          >
-            <source src="/pub/images/main_video.mp4" type="video/mp4" />
-          </video>
+          <img src="/pub/images/cndh_hero_still.png" alt="깨끗한 에너지, 따뜻한 세상" />
         </div>
         <div className="hero-copy">
           <h2>
-            Value No.1
+            깨끗한 에너지,
             <br />
-            Sustainable Clean
-            <br />
-            energy Partner
+            따뜻한 세상
           </h2>
-          <p>깨끗한 에너지 서비스를 통해 고객과 함께 성장하는 친환경 기업을 만들겠습니다.</p>
-          <div className="hero-controls">
-            <div className="hero-progress" aria-hidden="true">
-              <i />
-            </div>
-            <button type="button" className="hero-pause" aria-label="일시정지">
-              ❚❚
-            </button>
-          </div>
+          <p>청라에너지가 만들어 갑니다.</p>
         </div>
         <a href="#mcon01" className="gobtm" aria-label="아래로 이동">
           <img src="/pub/images/arrow_gobtm.svg" alt="" />

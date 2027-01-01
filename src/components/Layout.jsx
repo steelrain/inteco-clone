@@ -2,14 +2,14 @@ import { Link } from 'react-router-dom'
 import Header from './Header'
 import Footer from './Footer'
 
-export default function Layout({ children, onHero = false, showFloat = true }) {
+export default function Layout({ children, onHero = false, lightHero = false, showFloat = true }) {
   return (
     <>
       <div className="skip-links">
         <a href="#gnb">주메뉴 바로가기</a>
         <a href="#mainContent">본문 바로가기</a>
       </div>
-      <Header onHero={onHero} />
+      <Header onHero={onHero} lightHero={lightHero} />
       <main id="mainContent">{children}</main>
       <Footer />
       {showFloat ? (
