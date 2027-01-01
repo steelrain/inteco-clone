@@ -149,9 +149,7 @@ export default function AlertPopup() {
           onFocus={setFront}
           onClose={() => setNoticeOpen(false)}
         >
-          <a href="http://59.18.101.122:8080/login" target="_blank" rel="noreferrer">
-            <img src="/pub/images/cndh_popup_voucher.jpg" alt="에너지바우처 차감등록 기간 안내" />
-          </a>
+          <img src="/pub/images/cndh_popup_voucher.jpg" alt="에너지바우처 차감등록 기간 안내" />
         </Popup>
       ) : null}
 

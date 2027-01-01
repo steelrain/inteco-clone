@@ -111,10 +111,10 @@ export default function Header({ onHero = false, lightHero = false }) {
                   </div>
                 ))}
               </div>
-              <a className="mega-cs" href="http://59.18.101.122:8080/" target="_blank" rel="noreferrer">
+              <div className="mega-cs">
                 <img src="/pub/images/icon_gnb_ai3.svg" alt="" />
                 <strong>열요금조회ㆍ바우처관리</strong>
-              </a>
+              </div>
             </div>
           </div>
         </div>
